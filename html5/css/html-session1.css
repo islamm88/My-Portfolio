@@ -605,6 +605,29 @@
           padding: 10px;
         }
       }
+      .containt {
+        .part2 {
+          .div-img {
+            img {
+              display: block;
+              width: 100%;
+
+            }
+          }
+      }
+      }
+    }
+
+    #html-rm , #css-rm , #js-rm , #tw-rm , #rc-rm {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+    }
+
+    #RM {
+      display: flex;
+      align-items: start;
+      flex-wrap: wrap;
     }
   }
   #session1-htmlIntro {
