@@ -1,0 +1,249 @@
+* Tailwindcss is Framework css
+=================================
+
+Session-1
+=========
+
+Eazy Build 
+-----------
+
+    - <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    - Create empt file name is tailwind.config.js
+    - Extention Tailwind CSS intelliSense
+
+
+Why use it ?
+=============
+
+1- Using Classes
+2- Mobile-first
+3- Style elements quickly
+4- easy Dark or light mode
+5- Transitions and animations
+
+
+1- Typography
+==============
+
+    - font-family
+    - font-size
+    - Font Style
+    - Font weight 
+    - letter Spacing
+    - line-height
+    - Text Align
+    - color
+    - decoration
+    - Indent in Tailwind CSS
+
+
+1-1 font-family in Tailwind CSS
+---------------------------
+Utilities for controlling the font family of an element.
+
+- font-sans
+- font-serif
+- font-mono
+
+Using font from google font .
+
+- font-[Roboto]
+
+
+
+1-2 font-size in Tailwind CSS
+--------------------------
+- text-xs (12px)
+- text-sm (14px)
+- text-base (16px)
+- text-lg (18px)
+- text-xl (20px)
+- text-2xl (24px)
+- text-3xl (30px)
+- text-4xl (36px)
+- text-5xl (48px)
+- text-6xl (60px)
+- text-7xl (72px)
+- text-8xl (96px)
+- text-9xl (128px)
+
+1-3 Font Style in Tailwind CSS
+----------------------------
+- italic - font-style: italic
+- not-italic - font-style: normal
+
+1-4 Font weight in Tailwind CSS
+---------------------------
+- font-thin → 100
+- font-extralight → 200
+- font-light → 300
+- font-normal → 400
+- font-medium → 500
+- font-semibold → 600
+- font-bold → 700
+- font-extrabold → 800
+- font-black → 900
+
+1-5 letter Spacing in Tailwind CSS
+------------------------------
+- tracking-tighter → -0.05em
+- tracking-tight → -0.025em
+- tracking-normal → 0em
+- tracking-wide → 0.025em
+- tracking-wider → 0.05em
+- tracking-widest → 0.1em
+
+
+1-6 line-height in Tailwind CSS
+---------------------------------
+- leading-none → 1
+- leading-tight → 1.25
+- leading-snug → 1.375
+- leading-normal → 1.5
+- leading-relaxed → 1.625
+- leading-loose → 2
+- leading-3
+- leading-4
+- leading-5
+- leading-6
+- leading-7
+- leading-8
+- leading-9
+- leading-10
+
+1-7 Text Align in Tailwind CSS
+---------------------------
+- text-left → text-align: left;
+- text-center → text-align: center;
+- text-right → text-align: right;
+- text-justify → text-align: justify;
+
+1-8 color in Tailwind CSS
+----------------------
+text-inherit
+text-current
+text-transparent
+text-black
+text-red-200
+text-green-700
+text-yellow-400/10
+text-blue-950/50
+text-purple-400/100
+
+1-9 decoration in Tailwind CSS
+--------------------------------
+- underline
+  - decoration-double
+  - decoration-wavy
+  - decoration-dotted
+- overline
+- line-through
+- no-underline
+
+
+1-10 Indent in Tailwind CSS
+-----------------------------
+- indent-0 = text-indent: 0px;
+- indent-px = text-indent: 1px;
+- indent-1 = text-indent: 0.25rem;
+- indent-2 = text-indent: 0.5rem;
+- indent-4 = text-indent: 1rem;
+- indent-8 = text-indent: 2rem;
+- indent-16 = text-indent: 4rem;
+
+=======================================================================================================================
+
+Session-2
+=========
+
+2-1 Width in Tailwind CSS
+--------------------------
+- w-10 - Width: 40px
+- w-20 - Width: 80px
+- w-32 - Width: 128px
+- w-64 - Width: 256px
+- w-full - 100%
+- w-screen - 100vw
+- w-auto - Automatic
+- w-1/2 - 50%
+- w-1/3 - 33.333%
+- w-1/4 - 25%
+
+2-2 Height in Tailwind CSS
+-----------------------------
+- h-10 Height: 40px
+- h-20 Height: 80px
+- h-32 Height: 128px
+- h-64 Height: 256px
+- h-full 100%
+- h-screen 100vh
+- h-auto Automatic
+
+2-3 Margin in Tailwind CSS
+----------------------------
+- m-4 - margin: 16px
+- mt-4 - margin-top: 16px
+- mb-4 - margin-bottom: 16px
+- ms-4 - margin-inline-start: 16px
+- me-4 - margin-inline-end: 16px
+- mx-4 - margin left + right: 16px
+- my-4 - margin top + bottom: 16px
+- m-auto - margin: auto
+- -mt-4 - negative margin-top: -16px
+
+2-4 Padding in Tailwind CSS
+----------------------------
+- p-4 - padding: 16px
+- pt-4 - padding-top: 16px
+- pb-4 - padding-bottom: 16px
+- ps-4 - padding-inline-start: 16px
+- pe-4 - padding-inline-end: 16px
+- px-4 - padding left + right: 16px
+- py-4 - padding top + bottom: 16px
+
+2-5 Border in Tailwind CSS
+---------------------------
+1. Border Width
+
+    - border	1px
+    - border-0	No border
+    - border-2	2px
+    - border-4	4px
+    - border-8	8px
+
+2. Border Color
+
+    - border-red-500	Red border
+    - border-blue-500	Blue border
+    - border-green-500	Green border
+    - border-gray-300	Gray border
+    - border-black	Black border
+    - border-white	White border
+
+3- Border Direction
+
+    - border-t	Top
+    - border-b	Bottom
+    - border-s	Inline Start
+    - border-e	Inline End
+    - border-x	Left + Right
+    - border-y	Top + Bottom
+
+4. Border Style
+
+    - border-solid	    Solid line
+    - border-dashed	    Dashed line
+    - border-dotted	    Dotted line
+    - border-double	    Double line
+    - border-hidden	    Hidden border
+    - border-none	    No border
+
+5. Border Radius
+
+    - rounded-none	No radius
+    - rounded-sm	Small
+    - rounded-md	Medium
+    - rounded-lg	Large
+    - rounded-xl	Extra large
+    - rounded-2xl	2XL
+    - rounded-full	Fully rounded

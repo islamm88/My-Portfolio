@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/tailwind-global-css.css" />
+    <link rel="stylesheet" href="./css/tailwind-session2.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+    <title>Tailwind-Session2</title>
+  </head>
+  <body>
+    <aside id="html-aside">
+      <header>
+        <a href="./tailwind-session1.html"
+          ><img src="./img/talwindLogo.png" alt="my logo" loading="lazy"
+        /></a>
+        <h1>Tailwindcss v4.3</h1>
+        <button
+          onclick="document.getElementById('html-aside').style.left = '100%'"
+        >
+          <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+      </header>
+      <details>
+        <summary onclick="collapses_nav_site()">
+          <i class="fa-solid fa-chevron-down down-nav-site"></i
+          ><i class="fa-solid fa-chevron-right right-nav-site"></i> Sessions
+        </summary>
+        <ul class="nav-site-asid">
+          <li><a href="./html-session1.html">Session 1</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary onclick="collapses_nav_page()">
+          <i class="fa-solid fa-chevron-down down-nav_page"></i
+          ><i class="fa-solid fa-chevron-right right-nav_page"></i> Page
+          Navigation
+        </summary>
+        <ul class="nav-page-asid">
+          <li>
+            <a
+              href="#session1-webintro"
+              onclick="
+                document.getElementById('html-aside').style.left = '100%'
+              "
+              >xxx</a
+            >
+          </li>
+        </ul>
+      </details>
+    </aside>
+    <header id="header">
+      <div class="container">
+        <div id="logo">
+          <a href="./tailwind-session1.html"
+            ><img src="./img/talwindLogo.png" alt="my logo" loading="lazy"
+          /></a>
+          <h1>Tailwindcss v4.3</h1>
+          <bottom
+            onclick="document.getElementById('html-aside').style.left = '0'"
+            ><i class="fa-solid fa-bars"></i
+          ></bottom>
+        </div>
+        <h2>
+          SESSION 2
+          <a href="../assets/HTML5-Session1.pdf" target="_blank"
+            ><i class="fa-solid fa-file-pdf"></i
+          ></a>
+        </h2>
+      </div>
+    </header>
+    <ul class="nav-site">
+      <li><a href="./tailwind-session1.html">Session 1</a></li>
+      <li><a href="./tailwind-session2.html">Session 2</a></li>
+    </ul>
+    <ul class="nav-page">
+      <li><a href="#session1-TailwindIntro">Tailwind Introduction</a></li>
+      <li><a href="#session1-Responsive-design">Responsive design</a></li>
+      <li><a href="#session1-Typography">Typography"</a></li>
+    </ul>
+    <section id="session2-border-radius">
+      <div class="container">
+        <h2>border-radius</h2>
+        <h3>Rounded</h3>
+        <div class="containt">
+          <div class="part1">
+            <ul>
+              <li><code>rounded-none</code> - 0px - No radius</li>
+              <li><code>rounded-sm</code> - 2px - Small radius</li>
+              <li><code>rounded</code> - 4px - Default radius</li>
+              code
+              <li><code>rounded-lg</code> - 8px - Large radius</li>
+              <li><code>rounded-xl</code> - 12px - Extra large</li>
+              <li><code>rounded-2xl</code> - 16px - 2X large</li>
+              <li><code>rounded-3xl</code> - 24px - 3X large</li>
+              <li><code>rounded-full</code> - 9999px - Fully rounded</li>
+            </ul>
+          </div>
+          <div class="part2">
+            <div class="div-img">
+              <img src="./img/rounded.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <h3>Rounded Specific Corners</h3>
+        <div class="containt">
+          <div class="part1">
+            <ul>
+              <li><code>rounded-t-lg</code> - Top corners</li>
+              <li><code>rounded-tl-lg</code> - Top left corner</li>
+              <li><code>rounded-tr-lg</code> - Top right corner</li>
+              <li><code>rounded-b-lg</code> - Bottom corners</li>
+              <li><code>rounded-bl-lg</code> - Bottom left corner</li>
+              <li><code>rounded-br-lg</code> - Bottom right corner</li>
+              <li><code>rounded-l-lg</code> - Left corners</li>
+              <li><code>rounded-r-lg</code> - Right corners</li>
+              <li><code>rounded-s-lg</code> - Start corners</li>
+              <li><code>rounded-e-lg</code> - End corners</li>
+            </ul>
+          </div>
+          <div class="part2">
+            <div class="div-img">
+              <img src="./img/rounded2.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="session2-Responsive-design-Dark">
+      <div class="container">
+        <h2>Responsive design</h2>
+        <h3>Responsive</h3>
+        <p>In Tailwind CSS, the design starts with <u>Mobile</u> first.</p>
+        <ul>
+          <li>Mobile: text-sm</li>
+          <li>Tablet (≥768px): text-lg</li>
+          <li>Desktop (≥1024px): text-xl</li>
+        </ul>
+        <div class="containt">
+          <div class="part1">
+            <ul>
+              <li>Default - from <span>0</span> to <span>639px</span></li>
+              <li>sm - from <span>640px</span> to <span>767px</span></li>
+              <li>md - from <span>768px</span> to <span>1023px</span></li>
+              <li>lg - from <span>1024px</span> to <span>1279px</span></li>
+              <li>xl - from <span>1280px</span> to <span>1535px</span></li>
+              <li>2xl - from <span>1536px</span> and <span>above</span></li>
+            </ul>
+          </div>
+          <div class="part2">
+            <div class="div-img">
+              <img src="./img/Responsive.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <h3>Dark Mode</h3>
+        <div class="containt">
+          <div class="part1">
+            <ul>
+              <li><code>bg-white</code> → <code>dark:bg-gray-900</code></li>
+              <li><code>text-black</code> → <code>dark:text-white</code></li>
+              <li><code>bg-gray-100</code> → <code>dark:bg-gray-800</code></li>
+              <li>
+                <code>text-gray-700</code> → <code>dark:text-gray-300</code>
+              </li>
+              <li>
+                <code>border-gray-300</code> → <code>dark:border-gray-700</code>
+              </li>
+            </ul>
+          </div>
+          <div class="part2">
+            <div class="div-img">
+              <img src="./img/dark.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="session2-Color">
+      <div class="container">
+        <h2>Color</h2>
+        <h3>Color in Tailwind CSS</h3>
+        <div class="containt">
+          <div class="part1">
+            <ul>
+              <li>bg-* Sets the background color of an element</li>
+              <li>text-* Sets the text color of an element</li>
+              <li>decoration-* Sets the text decoration color of an element</li>
+              <li>border-* Sets the border color of an element</li>
+              <li>shadow-* Sets the color of box shadows</li>
+            </ul>
+          </div>
+          <div class="part2">
+            <div class="div-img">
+              <img src="./img/text-color&dark.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="session2-flex-box">
+      <div class="container">
+        <h2>Flex Box</h2>
+        <div class="containt">
+          <div class="part1">
+            <h3>Flex & Diraction</h3>
+            <ul>
+              <li><code>flex</code> - Display Flex</li>
+              <li><code>flex-row</code> - Horizontal direction</li>
+              <li><code>flex-row-reverse</code> - Horizontal reverse</li>
+              <li><code>flex-col</code> - Vertical direction</li>
+              <li><code>flex-col-reverse</code> - Vertical reverse</li>
+            </ul>
+          </div>
+          <div class="part2">
+                  <div class="div-img">
+              <img src="./img/flex-diraction.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="containt">
+          <div class="part1">
+            <h3>Justify</h3>
+            <ul>
+              <li>
+                <code>justify-start</code> - justify-content: flex-start - Start
+              </li>
+              <li>
+                <code>justify-end</code> - justify-content: flex-end - End
+              </li>
+              <li>
+                <code>justify-center</code> - justify-content: center - Center
+              </li>
+              <li>
+                <code>justify-between</code> - justify-content: space-between -
+                Space between
+              </li>
+              <li>
+                <code>justify-around</code> - justify-content: space-around -
+                Space around
+              </li>
+              <li>
+                <code>justify-evenly</code> - justify-content: space-evenly -
+                Equal spacing
+              </li>
+            </ul>
+          </div>
+          <div class="part2">
+            <div class="div-img">
+              <img src="./img/flex-justify.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="containt">
+          <div class="part1">
+            <h3>Align Items</h3>
+            <ul>
+              <li>
+                <code>items-start</code> - align-items: flex-start - Start
+              </li>
+              <li><code>items-end</code> - align-items: flex-end - End</li>
+              <li><code>items-center</code> - align-items: center - Center</li>
+              <li>
+                <code>items-baseline</code> - align-items: baseline - Baseline
+              </li>
+              <li>
+                <code>items-stretch</code> - align-items: stretch - Stretch
+                (default)
+              </li>
+            </ul>
+          </div>
+          <div class="part2">
+              <div class="div-img">
+              <img src="./img/flex-align.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="containt">
+          <div class="part1">
+            <h3>Flex Wrap</h3>
+            <ul>
+              <li>
+                <code>flex-nowrap</code> - flex-wrap: nowrap - No wrapping
+              </li>
+              <li><code>flex-wrap</code> - flex-wrap: wrap - Allow wrapping</li>
+              <li>
+                <code>flex-wrap-reverse</code> - flex-wrap: wrap-reverse -
+                Reverse wrapping
+              </li>
+            </ul>
+          </div>
+          <div class="part2"></div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
